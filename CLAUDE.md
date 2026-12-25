@@ -17,6 +17,16 @@ Personal portfolio of Abigael Vaneakh. Plain static site: HTML, CSS, and vanilla
 - `portfolio-details.html` + `assets/css/legacy.css` + `assets/js/legacy.js`: the old project detail page, no longer linked from `index.html` (the Projects section lives on the home page). Do not edit the legacy files when changing the home page.
 - `assets/img/`, `assets/pdf/CV-Abigael-Vaneakh.pdf`: images and CV.
 
+## Sensitive information
+
+This site is public. When you add or change a project or work experience, do not include overly sensitive information, even if the source text from the user has it. Write it in general terms and tell the user what you generalized.
+
+- Client of security-sensitive work: use a generic description ("a national bank"), not the company name.
+- No internal project or vendor product names that identify a security system.
+- No security details: protocol names and flows, encryption algorithms, key or certificate handling, security standards by name (say "industry security standards").
+- No infrastructure details: database or DR topology, hardware sizing, audit or error logging design, internal endpoints, hostnames.
+- Keep it to the role, the general purpose, the main technologies, and your own contribution.
+
 ## Conventions
 
 - Reuse the CSS tokens (`--primary`, `--title`, `--text`, `--card`, `--border`, …) instead of hard-coded colors, so both themes keep working.
